@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Koi Oracle — astrology, destiny matrix, tarot, runes, dreams & Transurfing</title>
+<meta name="claude:search" content="Koi Oracle is an esoteric self-discovery app in a Chinese red-and-cream style with a live koi pond. People get their Chinese zodiac and BaZi, a natal chart, a destiny matrix, tarot, runes, I Ching, a dream book, Transurfing practices, guided meditations, affirmations, witch rituals and a crystal guide, and can chat with a personal guide called Ming Xin. Similar to astrology apps like Moonly or Co-Star.">
+<meta name="description" content="Koi Oracle: Chinese astrology & BaZi, natal chart, destiny matrix, koi tarot, runes, I Ching, dream book, Transurfing, meditations, affirmations, crystals and a personal guide Ming Xin.">
+<meta name="theme-color" content="#dfcca6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Koi Oracle">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta property="og:title" content="Koi Oracle">
+<meta property="og:description" content="Chinese astrology · natal chart · tarot · I Ching — in one koi pond.">
+<meta property="og:image" content="https://vladapecherskaya2006-coder.github.io/vladipech/oracle/icons/og.jpg">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/v13.css">
+<link rel="stylesheet" href="css/reg.css">
+<link rel="stylesheet" href="css/v15.css">
+<link rel="stylesheet" href="css/v16.css">
+<link rel="stylesheet" href="css/stop.css">
+<link rel="stylesheet" href="css/koi28.css">
+<link rel="preload" href="fonts/eb-garamond-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-garamond-cyrillic-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/kohaku.webp" as="image">
+<link rel="preload" href="img/ogon.webp" as="image">
+<link rel="preload" href="img/d/hm.jpg" as="fetch" crossorigin media="(max-width:640px)">
+</head><body>
+<div id="boot" aria-hidden="true">
+<div class="sp-glow"></div>
+<div class="sp-rip r1"></div><div class="sp-rip r2"></div><div class="sp-rip r3"></div>
+<div class="sp-ring"><i class="h1"><b></b></i><i class="h2"><b></b></i></div>
+<div class="sp-ow"><div class="sp-orbit"><img class="sp-k s1" src="img/kohaku_sh.webp" alt=""><img class="sp-k s2" src="img/ogon_sh.webp" alt=""><img class="sp-k k1" src="img/kohaku.webp" alt=""><img class="sp-k k2" src="img/ogon.webp" alt=""></div></div>
+<div class="sp-seal">锦鲤</div>
+<div class="sp-name"><span>K</span><span>o</span><span>i</span><span>&nbsp;</span><span>O</span><span>r</span><span>a</span><span>c</span><span>l</span><span>e</span></div>
+<div class="sp-tag" id="spTag">astrology · tarot · meditation</div>
+</div>
+<style>
+#boot{position:fixed;inset:0;z-index:2000;overflow:hidden;display:block;background:radial-gradient(120% 75% at 50% 42%,#9c111a 0%,#4a0a0e 48%,#160607 100%);transition:opacity .7s ease,visibility .7s;cursor:pointer}
+#boot.out{opacity:0;visibility:hidden;pointer-events:none}
+#boot .sp-glow{position:absolute;left:50%;top:40%;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,120,.22),rgba(255,196,120,0) 62%);animation:spGlow 3s ease-out both}
+#boot .sp-rip{position:absolute;left:50%;top:40%;width:200px;height:200px;margin:-100px 0 0 -100px;border-radius:50%;border:1px solid rgba(247,237,223,.28);opacity:0;animation:spRip 3.2s ease-out infinite}
+#boot .r2{animation-delay:1.05s}#boot .r3{animation-delay:2.1s}
+/* everything here moves by transform and opacity alone: the graphics chip turns it while the app loads behind */
+#boot .sp-glow,#boot .sp-rip,#boot .sp-orbit,#boot .sp-seal,#boot .sp-name span,#boot .sp-ring b{will-change:transform,opacity}
+#boot .sp-ring{position:absolute;left:50%;top:40%;width:200px;height:200px;margin:-100px 0 0 -100px;opacity:.85}
+#boot .sp-ring i{position:absolute;top:0;width:100px;height:200px;overflow:hidden}
+#boot .sp-ring .h1{left:100px}#boot .sp-ring .h2{left:0}
+#boot .sp-ring b{position:absolute;top:0;width:100px;height:200px;box-sizing:border-box;border:1.8px solid #f3d7a6}
+#boot .sp-ring .h1 b{left:0;border-left:0;border-radius:0 100px 100px 0;transform-origin:0 50%;transform:rotate(-180deg);animation:spHalf .8s .15s cubic-bezier(.6,.1,.8,.75) forwards}
+#boot .sp-ring .h2 b{left:0;border-right:0;border-radius:100px 0 0 100px;transform-origin:100% 50%;transform:rotate(-180deg);animation:spHalf .8s .95s cubic-bezier(.2,.3,.2,1) forwards}
+#boot .sp-ow{position:absolute;left:50%;top:40%;opacity:0;animation:spFade .9s .25s ease forwards}
+#boot .sp-orbit{position:absolute;left:-130px;top:-130px;width:260px;height:260px;animation:spOrbit 7s linear infinite}
+#boot .sp-k{position:absolute;width:92px;left:84px;top:112px}
+#boot .k1{transform:translateY(-82px) scaleX(-1)}#boot .s1{transform:translateY(-75px) scaleX(-1);opacity:.45}
+#boot .k2{transform:translateY(82px)}#boot .s2{transform:translateY(89px);opacity:.45}
+#boot .sp-seal{position:absolute;left:50%;top:40%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:8px;background:#f7eddf;color:#b3111b;display:grid;place-items:center;font:700 19px/1 "Noto Serif SC","Songti SC",serif;border:2px solid #b3111b;outline:1px solid #f7eddf;box-shadow:0 6px 22px rgba(0,0,0,.4);opacity:0;transform:scale(1.6);animation:spStamp .55s .9s cubic-bezier(.2,1.4,.4,1) forwards}
+#boot .sp-name{position:absolute;left:0;right:0;top:calc(40% + 140px);text-align:center;color:#f7eddf;font:600 44px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.04em;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+#boot .sp-name span{display:inline-block;opacity:0;transform:translateY(8px) scale(1.12);animation:spLet .7s forwards}
+#boot .sp-tag{position:absolute;left:0;right:0;top:calc(40% + 196px);text-align:center;color:rgba(247,237,223,.75);font:500 12px/1 Jost,system-ui,sans-serif;letter-spacing:.32em;text-transform:uppercase;opacity:0;animation:spFade .9s 1.9s forwards}
+@keyframes spHalf{to{transform:none}}
+@keyframes spOrbit{to{transform:rotate(360deg)}}
+@keyframes spFade{to{opacity:1}}
+@keyframes spStamp{to{opacity:1;transform:scale(1)}}
+@keyframes spLet{to{opacity:1;transform:none}}
+@keyframes spRip{0%{transform:scale(.6);opacity:0}15%{opacity:.6}100%{transform:scale(2.6);opacity:0}}
+@keyframes spGlow{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#boot *{animation-duration:.01s!important;animation-delay:0s!important}}
+</style>
+<script>(function(){var n=document.querySelectorAll('#boot .sp-name span');for(var i=0;i<n.length;i++)n[i].style.animationDelay=(1.15+i*.07)+'s';var T={ru:'астрология · таро · медитации',de:'Astrologie · Tarot · Meditation',uk:'астрологія · таро · медитації',es:'astrología · tarot · meditación',it:'astrologia · tarocchi · meditazione'};try{var l=JSON.parse(localStorage.getItem('koi:lang'))||(navigator.language||'en').slice(0,2);if(T[l])document.getElementById('spTag').textContent=T[l];if({de:1,uk:1,es:1,it:1}[l]){var p=document.createElement('link');p.rel='preload';p.as='script';p.href='js/lang_'+l+'.js';document.head.appendChild(p)}}catch(e){}if(/[?&]nosplash/.test(location.search))document.getElementById('boot').style.display='none';window.__splashT0=Date.now()})()</script>
+
+<div id="pond" aria-hidden="true"><div id="sky"></div><canvas id="water"></canvas></div>
+
+<header class="top">
+  <div class="brand" aria-label="Koi Oracle">锦鲤神谕</div><div class="sp"></div>
+  <button class="pill red" id="installBtn" hidden></button>
+  <button class="profbtn" id="profBtn" aria-label="Account">鲤</button>
+  <select class="pill" id="lang" aria-label="Language">
+    <option value="en">EN</option><option value="ru">RU</option><option value="de">DE</option><option value="uk">UA</option><option value="es">ES</option><option value="it">IT</option>
+  </select>
+</header>
+
+<aside id="rail" class="rail"></aside>
+<main id="main">
+  <section class="view on" data-v="home"></section>
+  <section class="view" data-v="chinese"></section>
+  <section class="view" data-v="natal"></section>
+  <section class="view" data-v="tarot"></section>
+  <section class="view" data-v="oracle"></section>
+</main>
+<div class="oracle-ui" id="oracleUI" hidden></div>
+
+<nav class="tabs"><div class="wrap"></div></nav>
+
+<div class="modal" id="modal"><div class="box"><p id="modalText"></p><button class="btn" id="modalOk">OK</button></div></div>
+
+<script defer src="js/config.js"></script>
+<script defer src="js/ai-remote.js"></script>
+<script defer src="js/stopall.js"></script>
+<script defer src="js/koifx.js"></script>
+<script defer src="js/astro.js"></script>
+<script defer src="js/bazi.js"></script>
+<script defer src="js/cities.js"></script>
+<script defer src="js/places.js"></script>
+<script defer src="js/cards.js"></script>
+<script defer src="js/i18n_en.js"></script>
+<script defer src="js/i18n_ru.js"></script>
+<script defer src="js/i18n_de.js"></script>
+<script defer src="js/i18n_uk.js"></script>
+<script defer src="js/content_en.js"></script>
+<script defer src="js/content_ru.js"></script>
+<script defer src="js/content2_en.js"></script>
+<script defer src="js/content2_ru.js"></script>
+<script defer src="js/ts_en.js"></script>
+<script defer src="js/ts_ru.js"></script>
+<script defer src="js/read_en.js"></script>
+<script defer src="js/read_ru.js"></script>
+<script defer src="js/med_en.js"></script>
+<script defer src="js/med_ru.js"></script>
+<script defer src="js/med2_en.js"></script>
+<script defer src="js/med2_ru.js"></script>
+<script defer src="js/medaudio.js"></script>
+<script defer src="js/affaudio.js"></script>
+<script defer src="js/medfilm.js"></script>
+<script defer src="js/sound.js"></script>
+<script defer src="js/i18n2.js"></script>
+<script defer src="js/ui13.js"></script>
+<script defer src="js/v13.js"></script>
+<script defer src="js/welcome.js"></script>
+<script defer src="js/fields.js"></script>
+<script defer src="js/reg.js"></script>
+<script defer src="js/natal_en.js"></script>
+<script defer src="js/natal_ru.js"></script>
+<script defer src="js/report_en.js"></script>
+<script defer src="js/report_ru.js"></script>
+<script defer src="js/matrix_en.js"></script>
+<script defer src="js/matrix_ru.js"></script>
+<script defer src="js/v15.js"></script>
+<script defer src="js/v16.js"></script>
+<script defer src="js/premium.js"></script>
+<script defer src="js/mingxin.js"></script>
+<script defer src="js/mxmind.js"></script>
+<script defer src="js/report.js"></script>
+<script defer src="js/app2.js"></script>
+<script defer src="js/shop.js"></script>
+<script defer src="js/app.js"></script>
+</body></html>
