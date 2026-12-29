@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Koi Oracle — App installieren</title>
+<meta name="description" content="Koi Oracle für Android, iPhone und Computer: Meditation, Mond, Tarot und ein Koi-Teich.">
+<meta name="theme-color" content="#dfcca6">
+<link rel="canonical" href="https://app.koioracle.com/install.html">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Koi Oracle">
+<link rel="stylesheet" href="css/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100dvh;background:#5c1612;color:#2b1a14;font:400 18px/1.5 "EB Garamond",Georgia,serif;display:grid;place-items:center;padding:28px 16px}
+main{width:min(440px,100%);background:#e0cca6;border-radius:10px;overflow:hidden;box-shadow:0 24px 60px rgba(20,3,2,.5)}
+.pic{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 62%}
+.in{padding:24px 26px 28px;text-align:center}
+h1{font:600 40px/1.05 "Cormorant Garamond",Georgia,serif}
+#lead{margin:10px 0 20px}
+.b{display:block;width:100%;padding:16px 18px;border:0;border-radius:8px;background:#8e2620;color:#f8ecd2;font:500 18px/1.2 Jost,sans-serif;text-decoration:none;cursor:pointer}
+.b+.b{margin-top:10px}.b.g{background:none;color:#7a1f1a;box-shadow:inset 0 0 0 1px #a5574a}
+.b:focus-visible{outline:3px solid #2b1a14;outline-offset:2px}
+ol{text-align:left;padding-left:24px;margin:0 0 20px}li{margin:6px 0}li::marker{color:#8e2620;font-weight:600}
+#note{margin-top:16px;font-size:16px;color:#5a3d30}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <img class="pic" src="img/d/l01.jpg" alt="" width="640" height="360">
+  <div class="in">
+    <h1>Koi Oracle</h1>
+    <p id="lead"></p>
+    <ol id="steps" hidden></ol>
+    <button class="b" id="go" type="button" hidden></button>
+    <a class="b g" id="open" href="./"></a>
+    <p id="note" hidden></p>
+  </div>
+</main>
+<script src="js/install.js"></script>
+</body>
+</html>
